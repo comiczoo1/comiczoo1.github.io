@@ -1,0 +1,35 @@
+{
+  "ok": true,
+  "project": "project-13119679",
+  "generated_at": "2026-08-21 14:10:11",
+  "chrome": "E:\\playwright-browsers\\chromium-1187\\chrome-win\\chrome.exe",
+  "routes": [
+    "/",
+    "/about",
+    "/comic/abyss-echo",
+    "/comic/blade-and-boy",
+    "/comic/blooming-season",
+    "/comic/comic-club-daily",
+    "/comic/guardian-contract",
+    "/comic/hoop-dreams",
+    "/comic/illusion-labyrinth",
+    "/comic/mecha-era",
+    "/comic/mist-jianghu",
+    "/comic/shanhai-chronicles",
+    "/comic/sky-wings",
+    "/comic/spirit-contractor",
+    "/comic/spirit-of-food",
+    "/comic/star-rail-train",
+    "/comic/starlight-collector",
+    "/comic/sword-of-eternal-flame",
+    "/comic/time-space-messenger",
+    "/comic/urban-power-bureau",
+    "/comics",
+    "/contact"
+  ],
+  "route_count": 22,
+  "missing_assets": [],
+  "warnings": [
+    "缺失的非关键本地资源：/vite.svg"
+  ]
+}
